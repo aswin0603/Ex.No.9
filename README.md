@@ -131,11 +131,7 @@ The following AI tools are examples of platforms used for video generation:
 | Pika                   | AI video creation and editing               |
 | Kling AI               | Text-to-video and image-to-video generation |
 
-**Selected Tool:** OpenAI Sora
 
-**Website:** [https://sora.com/](https://sora.com/?utm_source=chatgpt.com)
-
-**Input:** Advanced Refined Prompt (Prompt 4).
 
 ### **7. Video Generation and Iteration**
 
@@ -170,17 +166,8 @@ The refined prompt provides more specific visual instructions than the basic pro
 
 However, exact reproduction may not be possible because AI-generated videos can differ in object placement, motion, textures, and camera perspective.
 
-## **Deliverables**
 
-### **1. Original Video**
-
-The reference video is considered the input for visual analysis and prompt creation.
-
-### **2. Final Generated Video**
-
-The final video is intended to be generated using OpenAI Sora with the advanced refined prompt (Prompt 4).
-
-### **3. Prompts Used**
+### **Prompts Used**
 
 Four prompts were developed:
 
@@ -189,7 +176,7 @@ Four prompts were developed:
 3. Style-based cinematic description.
 4. Advanced prompt with scene details, motion, camera instructions, and visual consistency.
 
-### **4. Comparison Report**
+### **Comparison Report**
 
 The comparison demonstrated that adding specific visual descriptions and motion instructions improves control over the generated video.
 
